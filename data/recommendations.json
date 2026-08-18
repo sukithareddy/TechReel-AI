@@ -1,0 +1,74 @@
+[
+    {
+        "id": "T01",
+        "title": "5 DSA Patterns Every Software Engineer Should Know",
+        "description": "Practical data structures and algorithms patterns commonly used in coding interviews.",
+        "category": "DSA",
+        "difficulty": "Intermediate",
+        "educational_value": 95,
+        "hype_score": 5
+    },
+    {
+        "id": "T02",
+        "title": "How to Design a Scalable URL Shortener",
+        "description": "An introduction to system design and how real software systems are designed.",
+        "category": "HLD",
+        "difficulty": "Intermediate",
+        "educational_value": 92,
+        "hype_score": 8
+    },
+    {
+        "id": "T03",
+        "title": "Java Multithreading Explained with a Real Example",
+        "description": "A practical explanation of Java multithreading and concurrent programming.",
+        "category": "Java",
+        "difficulty": "Intermediate",
+        "educational_value": 90,
+        "hype_score": 6
+    },
+    {
+        "id": "T04",
+        "title": "How RAG Applications Actually Work",
+        "description": "An educational explanation of retrieval augmented generation and modern AI applications.",
+        "category": "AI",
+        "difficulty": "Advanced",
+        "educational_value": 94,
+        "hype_score": 7
+    },
+    {
+        "id": "T05",
+        "title": "10 AI Tools That Will Guarantee You a Job",
+        "description": "A viral video making exaggerated claims about AI tools and employment.",
+        "category": "AI",
+        "difficulty": "Beginner",
+        "educational_value": 25,
+        "hype_score": 95
+    },
+    {
+        "id": "T06",
+        "title": "Docker Explained for Beginners",
+        "description": "A practical introduction to containers and why developers use Docker.",
+        "category": "Cloud",
+        "difficulty": "Beginner",
+        "educational_value": 88,
+        "hype_score": 5
+    },
+    {
+        "id": "T07",
+        "title": "How Developers Choose a Laptop",
+        "description": "A practical guide to choosing laptop specifications for programming.",
+        "category": "Hardware",
+        "difficulty": "Beginner",
+        "educational_value": 82,
+        "hype_score": 10
+    },
+    {
+        "id": "T08",
+        "title": "What Software Engineers Actually Do",
+        "description": "An educational overview of software engineering roles and responsibilities.",
+        "category": "Career",
+        "difficulty": "Beginner",
+        "educational_value": 87,
+        "hype_score": 12
+    }
+]

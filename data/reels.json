@@ -1,0 +1,110 @@
+[
+    {
+        "id": "R01",
+        "title": "When Java code works on the first try 😂",
+        "description": "A programming meme about Java developers debugging code.",
+        "category": "Programming",
+        "interests": [
+            "Programming",
+            "Software Engineering"
+        ],
+        "watch_percentage": 94,
+        "liked": true,
+        "saved": false
+    },
+    {
+        "id": "R02",
+        "title": "A Day in the Life of a Software Engineer",
+        "description": "A Reel showing the daily work and lifestyle of a software engineer.",
+        "category": "Career",
+        "interests": [
+            "Software Engineering",
+            "Career"
+        ],
+        "watch_percentage": 91,
+        "liked": true,
+        "saved": true
+    },
+    {
+        "id": "R03",
+        "title": "When the interviewer asks you to reverse a linked list 😭",
+        "description": "A coding interview joke about solving a linked list problem.",
+        "category": "DSA",
+        "interests": [
+            "DSA",
+            "Coding Interviews",
+            "Software Engineering"
+        ],
+        "watch_percentage": 96,
+        "liked": true,
+        "saved": true
+    },
+    {
+        "id": "R04",
+        "title": "Best Laptop for Programmers in 2026",
+        "description": "Comparison of laptops for programming and software development.",
+        "category": "Hardware",
+        "interests": [
+            "Hardware",
+            "Programming",
+            "Software Engineering"
+        ],
+        "watch_percentage": 87,
+        "liked": true,
+        "saved": false
+    },
+    {
+        "id": "R05",
+        "title": "10 AI Tools That Will Get You a Job",
+        "description": "A viral video claiming that AI tools can guarantee a job.",
+        "category": "AI",
+        "interests": [
+            "AI",
+            "Career",
+            "Hype"
+        ],
+        "watch_percentage": 22,
+        "liked": false,
+        "saved": false
+    },
+    {
+        "id": "R06",
+        "title": "Python vs Java: Which Should You Learn?",
+        "description": "A discussion comparing Python and Java for software development.",
+        "category": "Programming",
+        "interests": [
+            "Programming",
+            "Software Engineering",
+            "Career"
+        ],
+        "watch_percentage": 89,
+        "liked": true,
+        "saved": true
+    },
+    {
+        "id": "R07",
+        "title": "Cloud Computing Explained in 60 Seconds",
+        "description": "A short educational explanation of cloud computing.",
+        "category": "Cloud",
+        "interests": [
+            "Cloud",
+            "Technology"
+        ],
+        "watch_percentage": 76,
+        "liked": true,
+        "saved": false
+    },
+    {
+        "id": "R08",
+        "title": "Gaming Setup Tour 🎮",
+        "description": "A creator showing an expensive gaming setup and accessories.",
+        "category": "Gaming",
+        "interests": [
+            "Gaming",
+            "Hardware"
+        ],
+        "watch_percentage": 45,
+        "liked": false,
+        "saved": false
+    }
+]
